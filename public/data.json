@@ -1,0 +1,131 @@
+{
+  "services": {
+    "coworking": [
+      {
+        "id": "residents",
+        "name": "Residents",
+        "description": "Your creative home",
+        "price": "200€",
+        "period": "month",
+        "features": [
+          "24/7 access",
+          "Dedicated desk",
+          "All community events",
+          "High-speed WiFi",
+          "Printing & scanning"
+        ]
+      },
+      {
+        "id": "flex",
+        "name": "Flex",
+        "description": "Flexibility for your rhythm",
+        "price": "170€",
+        "period": "month",
+        "features": [
+          "Hot desk access",
+          "Community events",
+          "High-speed WiFi",
+          "Flexible hours",
+          "Printing included"
+        ]
+      },
+      {
+        "id": "daily",
+        "name": "Daily Pass",
+        "description": "Try us for a day",
+        "price": "17€",
+        "period": "day",
+        "features": [
+          "Day access",
+          "Hot desk",
+          "WiFi",
+          "Coffee & tea",
+          "Community vibes"
+        ]
+      },
+      {
+        "id": "10day",
+        "name": "10-Day Pass",
+        "description": "Perfect for creative sprints",
+        "price": "120€",
+        "period": "10 days",
+        "features": [
+          "10 days access",
+          "Hot desk",
+          "WiFi & coffee",
+          "Flexible schedule",
+          "Community access"
+        ]
+      }
+    ],
+    "spaces": [
+      {
+        "id": "meeting",
+        "name": "Meeting Room",
+        "description": "Professional space for your important conversations",
+        "price": "15-20€",
+        "period": "hour",
+        "features": [
+          "Up to 8 people",
+          "Projector & screen",
+          "Whiteboard",
+          "Privacy",
+          "Coffee included"
+        ]
+      },
+      {
+        "id": "photovideo",
+        "name": "Photo/Video Studio",
+        "description": "Creative space for your visual projects",
+        "price": "80-120€",
+        "period": "session",
+        "features": [
+          "Natural light",
+          "White cyclorama",
+          "Professional setup",
+          "Flexible schedule",
+          "Equipment available"
+        ]
+      }
+    ]
+  },
+  "events": {
+    "weekly": [
+      {
+        "id": "yoga",
+        "name": "Yoga Sessions",
+        "description": "Start your day with mindful movement",
+        "price": "10-15€",
+        "schedule": "Every Monday & Wednesday, 8:30 AM",
+        "duration": "1 hour",
+        "category": "wellness"
+      },
+      {
+        "id": "workshops",
+        "name": "Creative Workshops",
+        "description": "Learn new skills with the community",
+        "price": "25-30€",
+        "schedule": "Thursdays, 6:00 PM",
+        "duration": "2-3 hours",
+        "category": "learning"
+      }
+    ],
+    "special": [
+      {
+        "id": "market",
+        "name": "Artist Market",
+        "description": "Showcase and sell your creations",
+        "price": "50€",
+        "schedule": "First Saturday of each month",
+        "duration": "Full day",
+        "category": "community"
+      }
+    ]
+  },
+  "contact": {
+    "whatsapp": "+34123456789",
+    "email": "hola@laotrasala.com",
+    "address": "Barcelona, Spain",
+    "hours": "Mon-Fri: 9:00-20:00, Sat-Sun: 10:00-18:00"
+  }
+}

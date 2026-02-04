@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;900&family=Caveat:wght@400;700&display=swap');
+
+:root {
+  --font-inter: 'Inter', sans-serif;
+  --font-caveat: 'Caveat', cursive;
+  --font-condensed: 'Roboto Condensed', 'Impact', 'Arial Black', sans-serif;
+}
+
+* {
+  font-family: var(--font-inter);
+}
+
+.font-handwritten {
+  font-family: var(--font-caveat);
+}
+
+.font-condensed {
+  font-family: var(--font-condensed);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+@layer utilities {
+  @keyframes float {
+    0%, 100% { 
+      transform: translateY(0px); 
+    }
+    50% { 
+      transform: translateY(-8px); 
+    }
+  }
+
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+
+  @keyframes fadeIn {
+    from { 
+      opacity: 0; 
+      transform: translateY(15px); 
+    }
+    to { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.4s ease-out forwards;
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3E9D4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C85826;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #036147;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+/* Button focus states */
+button:focus {
+  outline: 2px solid #C85826;
+  outline-offset: 2px;
+}
+
+button:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Selection color */
+::selection {
+  background: #C85826;
+  color: #F3E9D4;
+}
+
+::-moz-selection {
+  background: #C85826;
+  color: #F3E9D4;
+}

@@ -1,0 +1,51 @@
+{
+  "services": {
+    "residents": {
+      "insight": "No es solo un espacio. Es la otra sala de tu casa, donde las ideas cobran vida junto a mentes inquietas. ¿Quieres ser parte?",
+      "tone": "welcoming",
+      "color": "orange"
+    },
+    "flex": {
+      "insight": "ES CREATIVIDAD. Ideas que aparecen cuando compartes espacio con otras personas creativas. ¿Te unes a la comunidad?",
+      "tone": "energetic",
+      "color": "orange"
+    },
+    "daily": {
+      "insight": "ES EXPRESIÓN. Un espacio donde puedes probar, crear y ser. Perfecto para explorar sin compromisos. ¿Empezamos hoy?",
+      "tone": "casual",
+      "color": "pink"
+    },
+    "10day": {
+      "insight": "ES AMIGXS. Personas con las que compartes tiempo, proyectos y café. 10 días para conectar con tu comunidad creativa.",
+      "tone": "supportive",
+      "color": "orange"
+    },
+    "meeting": {
+      "insight": "ES COMUNIDAD. En los talleres, en los detalles, en las personas. Un espacio donde tus ideas encuentran eco.",
+      "tone": "professional",
+      "color": "pink"
+    },
+    "photovideo": {
+      "insight": "ES ARTE. En los talleres, en los detalles, en las personas. La luz perfecta para tu próximo proyecto creativo.",
+      "tone": "enthusiastic",
+      "color": "orange"
+    }
+  },
+  "events": {
+    "yoga": {
+      "insight": "La otra sala de tu cabeza. Empieza el día con energía y conecta con tu comunidad. més amor si us plau ✨",
+      "tone": "calm",
+      "color": "pink"
+    },
+    "workshops": {
+      "insight": "ES CREATIVIDAD en acción. Ideas que aparecen cuando compartes espacio con otras mentes inquietas. ¿Vienes?",
+      "tone": "creative",
+      "color": "orange"
+    },
+    "market": {
+      "insight": "ES COMUNIDAD. Artistas, creadores y amigxs. Un espacio donde el arte se encuentra con las personas. ¿Participas?",
+      "tone": "inspiring",
+      "color": "pink"
+    }
+  }
+}
